@@ -50,4 +50,8 @@ I have basic knowledge of HTML, CSS, and JavaScript, and I’m currently learnin
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 
+### Fundamentos & Outras Linguagens
+
+![C](https://shields.io)
+
 ---
