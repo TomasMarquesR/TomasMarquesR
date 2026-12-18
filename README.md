@@ -52,6 +52,6 @@ I have basic knowledge of HTML, CSS, and JavaScript, and I’m currently learnin
 
 ### Fundamentos & Outras Linguagens
 
-![C](https://img.shields.io/badge/Java-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 ---
