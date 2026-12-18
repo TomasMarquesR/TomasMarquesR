@@ -5,7 +5,7 @@
 
 Currently studying **Information Systems** at **UFOP** and focusing on backend development with **Java**. 
 
-I have basic knowledge of HTML, CSS, and JavaScript, and I’m currently learning C.
+I have basic knowledge of HTML, CSS, and JavaScript, and I’m currently learning C and C++.
 
 ---
 
